@@ -1,6 +1,7 @@
 # Welcome to My Career AI Chatbot
 
 ## Foundational AI Agent — A Deliberate Starting Point
+
 This project is a foundational implementation of an AI Agent built using minimal abstraction and very basic agent engineering principles.
 Rather than relying heavily on AI orchestration frameworks, this system was intentionally constructed with:
 * Direct OpenAI API integration
@@ -29,7 +30,9 @@ This deployment demonstrates:
 ## What it does?
 The bot acts as a digital alter ego, answering questions about my career, experience, and professional journey. Powered by an LLM, it grounds its responses in predefined career documents (my CV PDFs and summary) to ensure contextual accuracy. It provides an interactive way for visitors to explore my background, skills, and work history in a dynamic and conversational format.
 
-## Technology Stack?This project is built using a lightweight yet production-aware AI stack, emphasizing foundational agent engineering, explicit control, and governance-conscious design over heavy framework dependency.
+## Technology Stack?
+
+This project is built using a lightweight yet production-aware AI stack, emphasizing foundational agent engineering, explicit control, and governance-conscious design over heavy framework dependency.
 
 * OpenAI API – Core LLM for reasoning and response generation
 * Prompt Engineering & Context Injection – Structured system prompts, identity framing, runtime date injection, and controlled document grounding to ensure deterministic and context-aware outputs
