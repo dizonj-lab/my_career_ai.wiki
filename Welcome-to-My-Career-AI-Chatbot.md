@@ -45,3 +45,6 @@ This project is built using a lightweight yet production-aware AI stack, emphasi
 * Hugging Face Spaces – Public cloud deployment
 
 The stack reflects deliberate design choices to prioritize clarity, observability, and architectural discipline while establishing a strong foundation for future advanced agent systems.
+
+## Solution Design
+[Context Diagram](docs/c4_level1-context.md)
