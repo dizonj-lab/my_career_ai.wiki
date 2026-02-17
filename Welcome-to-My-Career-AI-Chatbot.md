@@ -48,11 +48,11 @@ The stack reflects deliberate design choices to prioritize clarity, observabilit
 ## Solution Design
 
 The solution design in C4 using Mermaid.
-> [C4 Context Diagram](../../blob/main/docs/c4_level1-context.md)
+> [C4 Context Diagram](../../../blob/main/docs/c4_level1-context.md)
 
-> [C4 Container Diagram](../../blob/main/docs/c4_level2-container.md)
+> [C4 Container Diagram](../../../blob/main/docs/c4_level2-container.md)
 
-> [C4 Components Diagram](../../blob/main/docs/c4_level3-components.md)
+> [C4 Components Diagram](../../../blob/main/docs/c4_level3-components.md)
 
 > [Sequence Diagram](../../blob/main/docs/sequence_diagrams.md)
 
