@@ -1,5 +1,3 @@
-# Welcome to My Career AI Chatbot
-
 ## Foundational AI Agent — A Deliberate Starting Point
 
 This project is a foundational implementation of an AI Agent built using minimal abstraction and very basic agent engineering principles.
