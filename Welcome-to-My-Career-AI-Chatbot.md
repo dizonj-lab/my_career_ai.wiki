@@ -8,10 +8,9 @@ Rather than relying heavily on AI orchestration frameworks, this system was inte
 * Simple document grounding
 * Custom function handling logic
 
-The objective was not to build the most advanced agent possible on day one.
-The objective was to start building something purposeful, understand the mechanics deeply, and create a working baseline that can evolve.
+The objective was not to build the most advanced agent on day one, but to move beyond theory and construct something purposeful and functional. 
 
-This project is inspired by Ed’s AI Agent Engineering approach, particularly the principle of grounding an AI agent to a defined and controlled set of data in this case, curated career documents and CV PDFs to ensure contextually accurate and reliable responses.
+This project focuses on understanding the mechanics of agent engineering deeply while establishing a working baseline that can evolve over time. It leverages an LLM constrained to a defined and controlled dataset (specifically curated career documents and CV PDFs) to ground responses in verified information. By intentionally limiting the agent’s knowledge scope, the system ensures contextually accurate, reliable, and professional outputs while reinforcing disciplined, data-driven AI design principles.
 
 ## How it works?
 The AI Career Agent is publicly deployed on Hugging Face Spaces:
@@ -47,4 +46,21 @@ This project is built using a lightweight yet production-aware AI stack, emphasi
 The stack reflects deliberate design choices to prioritize clarity, observability, and architectural discipline while establishing a strong foundation for future advanced agent systems.
 
 ## Solution Design
-[Context Diagram](docs/c4_level1-context.md)
+
+The solution design in C4 using Mermaid.
+> [C4 Context Diagram](https://www.linkedin.com/in/eddonner/)
+
+> [C4 Container Diagram](../../blob/main/docs/c4_level2-container.md)
+
+> [C4 Components Diagram](../../blob/main/docs/c4_level3-components.md)
+
+> [Sequence Diagram](../../blob/main/docs/sequence_diagrams.md)
+
+## Lessons and Opportunities
+This project lays the groundwork for future enhancements, including:
+1. Agentic AI with RAG-based grounding for structured knowledge retrieval
+1. Guardrails design using constrained rule-based datasets
+1. MCP-style extensibility by expanding agent capabilities through structured tools and dynamic prompt injection
+
+## Kudos!
+This project is inspired by [Ed Donner](../../blob/main/docs/c4_level1-context.md) Foundational AI Agent Engineering approach, particularly the principle of grounding an AI agent to a defined and controlled set of data. This project is also the practical application of the Agentic RAG concepts in my NUS Graduate Certificate course in Intelligent Reasoning systems. 
